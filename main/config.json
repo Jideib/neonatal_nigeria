@@ -1,0 +1,28 @@
+{
+  "processed_dir": "/home/jfamworkshop/neonatal_nigeria/data/processed",
+  "out_dir": "/home/jfamworkshop/neonatal_nigeria/results",
+  "featureset": "main",
+  "subset": "all",
+  "exclude_waves": [],
+  "drop": [],
+  "models": [
+    "lr",
+    "rf",
+    "xgb",
+    "lgbm"
+  ],
+  "imbalance": [
+    "none",
+    "class_weight",
+    "smote"
+  ],
+  "schemes": [
+    "temporal",
+    "pooled"
+  ],
+  "n_iter": 6,
+  "folds": 5,
+  "n_boot": 200,
+  "rf_trees": 300,
+  "sample_frac": 1.0
+}
