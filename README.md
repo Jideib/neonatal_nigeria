@@ -1,6 +1,6 @@
 # NeoRisk: Maternal–Newborn Care-Continuum Analytics & Neonatal Mortality Risk Stratification (Nigeria, 2003–2024)
 
-##This is my Undergraduate project defended and submitted to Department of Data Science, Miva Open University in 2026 but with an addition of Service-Delivery & Operation Dashboard to address structural barriers.
+## This is my Undergraduate project defended and submitted to Department of Data Science, Miva Open University in 2026 but with an addition of Service-Delivery & Operation Dashboard to address structural barriers.
 
 An end-to-end epidemiological machine learning pipeline, health-equity analytics, and executive healthcare operations dashboard analyzing **126,363 live births** across five waves of the **Nigeria Demographic and Health Surveys (NDHS: 2003, 2008, 2013, 2018, and 2024)**.
 
