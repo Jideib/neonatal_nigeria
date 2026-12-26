@@ -1,151 +1,151 @@
 wave,region,stage_order,stage_name,retention_pct
-2003,1,1,1. Total Last Births,100.0
-2003,1,2,2. ANC 4+ Visits,57.41
-2003,1,3,3. + Facility Delivery,33.71
-2003,1,4,4. + Skilled Attendant,33.2
-2003,1,5,5. + Newborn PNC (Full Continuum),
-2003,2,1,1. Total Last Births,100.0
-2003,2,2,2. ANC 4+ Visits,32.74
-2003,2,3,3. + Facility Delivery,12.79
-2003,2,4,4. + Skilled Attendant,11.57
-2003,2,5,5. + Newborn PNC (Full Continuum),
-2003,3,1,1. Total Last Births,100.0
-2003,3,2,2. ANC 4+ Visits,29.09
-2003,3,3,3. + Facility Delivery,9.45
-2003,3,4,4. + Skilled Attendant,9.02
-2003,3,5,5. + Newborn PNC (Full Continuum),
-2003,4,1,1. Total Last Births,100.0
-2003,4,2,2. ANC 4+ Visits,84.0
-2003,4,3,3. + Facility Delivery,61.73
-2003,4,4,4. + Skilled Attendant,60.98
-2003,4,5,5. + Newborn PNC (Full Continuum),
-2003,5,1,1. Total Last Births,100.0
-2003,5,2,2. ANC 4+ Visits,68.76
-2003,5,3,3. + Facility Delivery,45.19
-2003,5,4,4. + Skilled Attendant,43.18
-2003,5,5,5. + Newborn PNC (Full Continuum),
-2003,6,1,1. Total Last Births,100.0
-2003,6,2,2. ANC 4+ Visits,94.69
-2003,6,3,3. + Facility Delivery,71.68
-2003,6,4,4. + Skilled Attendant,69.76
-2003,6,5,5. + Newborn PNC (Full Continuum),
-2008,1,1,1. Total Last Births,100.0
-2008,1,2,2. ANC 4+ Visits,56.83
-2008,1,3,3. + Facility Delivery,35.28
-2008,1,4,4. + Skilled Attendant,33.07
-2008,1,5,5. + Newborn PNC (Full Continuum),19.27
-2008,2,1,1. Total Last Births,100.0
-2008,2,2,2. ANC 4+ Visits,39.71
-2008,2,3,3. + Facility Delivery,14.8
-2008,2,4,4. + Skilled Attendant,13.33
-2008,2,5,5. + Newborn PNC (Full Continuum),8.08
-2008,3,1,1. Total Last Births,100.0
-2008,3,2,2. ANC 4+ Visits,30.82
-2008,3,3,3. + Facility Delivery,9.17
-2008,3,4,4. + Skilled Attendant,8.98
-2008,3,5,5. + Newborn PNC (Full Continuum),6.31
-2008,4,1,1. Total Last Births,100.0
-2008,4,2,2. ANC 4+ Visits,86.45
-2008,4,3,3. + Facility Delivery,67.33
-2008,4,4,4. + Skilled Attendant,65.95
-2008,4,5,5. + Newborn PNC (Full Continuum),30.63
-2008,5,1,1. Total Last Births,100.0
-2008,5,2,2. ANC 4+ Visits,67.98
-2008,5,3,3. + Facility Delivery,39.35
-2008,5,4,4. + Skilled Attendant,38.46
-2008,5,5,5. + Newborn PNC (Full Continuum),22.38
-2008,6,1,1. Total Last Births,100.0
-2008,6,2,2. ANC 4+ Visits,89.71
-2008,6,3,3. + Facility Delivery,68.54
-2008,6,4,4. + Skilled Attendant,67.46
-2008,6,5,5. + Newborn PNC (Full Continuum),51.49
-2013,1,1,1. Total Last Births,100.0
-2013,1,2,2. ANC 4+ Visits,52.25
-2013,1,3,3. + Facility Delivery,29.34
-2013,1,4,4. + Skilled Attendant,28.74
-2013,1,5,5. + Newborn PNC (Full Continuum),0.93
-2013,2,1,1. Total Last Births,100.0
-2013,2,2,2. ANC 4+ Visits,32.96
-2013,2,3,3. + Facility Delivery,9.96
-2013,2,4,4. + Skilled Attendant,9.89
-2013,2,5,5. + Newborn PNC (Full Continuum),0.72
-2013,3,1,1. Total Last Births,100.0
-2013,3,2,2. ANC 4+ Visits,22.03
-2013,3,3,3. + Facility Delivery,5.73
-2013,3,4,4. + Skilled Attendant,5.69
-2013,3,5,5. + Newborn PNC (Full Continuum),0.46
-2013,4,1,1. Total Last Births,100.0
-2013,4,2,2. ANC 4+ Visits,77.95
-2013,4,3,3. + Facility Delivery,48.13
-2013,4,4,4. + Skilled Attendant,47.66
-2013,4,5,5. + Newborn PNC (Full Continuum),4.78
-2013,5,1,1. Total Last Births,100.0
-2013,5,2,2. ANC 4+ Visits,64.07
-2013,5,3,3. + Facility Delivery,31.95
-2013,5,4,4. + Skilled Attendant,31.49
-2013,5,5,5. + Newborn PNC (Full Continuum),3.68
-2013,6,1,1. Total Last Births,100.0
-2013,6,2,2. ANC 4+ Visits,89.67
-2013,6,3,3. + Facility Delivery,60.08
-2013,6,4,4. + Skilled Attendant,59.51
-2013,6,5,5. + Newborn PNC (Full Continuum),10.55
-2018,1,1,1. Total Last Births,100.0
-2018,1,2,2. ANC 4+ Visits,54.7
-2018,1,3,3. + Facility Delivery,37.5
-2018,1,4,4. + Skilled Attendant,35.97
-2018,1,5,5. + Newborn PNC (Full Continuum),10.32
-2018,2,1,1. Total Last Births,100.0
-2018,2,2,2. ANC 4+ Visits,43.94
-2018,2,3,3. + Facility Delivery,18.42
-2018,2,4,4. + Skilled Attendant,16.47
-2018,2,5,5. + Newborn PNC (Full Continuum),4.35
-2018,3,1,1. Total Last Births,100.0
-2018,3,2,2. ANC 4+ Visits,42.52
-2018,3,3,3. + Facility Delivery,11.77
-2018,3,4,4. + Skilled Attendant,11.07
-2018,3,5,5. + Newborn PNC (Full Continuum),2.53
-2018,4,1,1. Total Last Births,100.0
-2018,4,2,2. ANC 4+ Visits,84.33
-2018,4,3,3. + Facility Delivery,69.17
-2018,4,4,4. + Skilled Attendant,66.46
-2018,4,5,5. + Newborn PNC (Full Continuum),37.5
-2018,5,1,1. Total Last Births,100.0
-2018,5,2,2. ANC 4+ Visits,72.71
-2018,5,3,3. + Facility Delivery,43.58
-2018,5,4,4. + Skilled Attendant,43.16
-2018,5,5,5. + Newborn PNC (Full Continuum),12.36
-2018,6,1,1. Total Last Births,100.0
-2018,6,2,2. ANC 4+ Visits,89.99
-2018,6,3,3. + Facility Delivery,66.25
-2018,6,4,4. + Skilled Attendant,65.36
-2018,6,5,5. + Newborn PNC (Full Continuum),27.21
-2024,1,1,1. Total Last Births,100.0
-2024,1,2,2. ANC 4+ Visits,40.49
-2024,1,3,3. + Facility Delivery,11.31
-2024,1,4,4. + Skilled Attendant,11.08
-2024,1,5,5. + Newborn PNC (Full Continuum),2.36
-2024,2,1,1. Total Last Births,100.0
-2024,2,2,2. ANC 4+ Visits,50.63
-2024,2,3,3. + Facility Delivery,19.65
-2024,2,4,4. + Skilled Attendant,18.68
-2024,2,5,5. + Newborn PNC (Full Continuum),4.52
-2024,3,1,1. Total Last Births,100.0
-2024,3,2,2. ANC 4+ Visits,49.77
-2024,3,3,3. + Facility Delivery,25.94
-2024,3,4,4. + Skilled Attendant,25.49
-2024,3,5,5. + Newborn PNC (Full Continuum),5.76
-2024,4,1,1. Total Last Births,100.0
-2024,4,2,2. ANC 4+ Visits,76.89
-2024,4,3,3. + Facility Delivery,47.28
-2024,4,4,4. + Skilled Attendant,45.42
-2024,4,5,5. + Newborn PNC (Full Continuum),8.55
-2024,5,1,1. Total Last Births,100.0
-2024,5,2,2. ANC 4+ Visits,75.93
-2024,5,3,3. + Facility Delivery,35.3
-2024,5,4,4. + Skilled Attendant,34.69
-2024,5,5,5. + Newborn PNC (Full Continuum),14.27
-2024,6,1,1. Total Last Births,100.0
-2024,6,2,2. ANC 4+ Visits,88.28
-2024,6,3,3. + Facility Delivery,45.98
-2024,6,4,4. + Skilled Attendant,45.16
-2024,6,5,5. + Newborn PNC (Full Continuum),16.75
+2003,North Central,1,1. Total Last Births,100.0
+2003,North Central,2,2. ANC 4+ Visits,57.41
+2003,North Central,3,3. + Facility Delivery,33.71
+2003,North Central,4,4. + Skilled Attendant,33.2
+2003,North Central,5,5. + Newborn PNC (Full Continuum),
+2003,North East,1,1. Total Last Births,100.0
+2003,North East,2,2. ANC 4+ Visits,32.74
+2003,North East,3,3. + Facility Delivery,12.79
+2003,North East,4,4. + Skilled Attendant,11.57
+2003,North East,5,5. + Newborn PNC (Full Continuum),
+2003,North West,1,1. Total Last Births,100.0
+2003,North West,2,2. ANC 4+ Visits,29.09
+2003,North West,3,3. + Facility Delivery,9.45
+2003,North West,4,4. + Skilled Attendant,9.02
+2003,North West,5,5. + Newborn PNC (Full Continuum),
+2003,South East,1,1. Total Last Births,100.0
+2003,South East,2,2. ANC 4+ Visits,84.0
+2003,South East,3,3. + Facility Delivery,61.73
+2003,South East,4,4. + Skilled Attendant,60.98
+2003,South East,5,5. + Newborn PNC (Full Continuum),
+2003,South South,1,1. Total Last Births,100.0
+2003,South South,2,2. ANC 4+ Visits,68.76
+2003,South South,3,3. + Facility Delivery,45.19
+2003,South South,4,4. + Skilled Attendant,43.18
+2003,South South,5,5. + Newborn PNC (Full Continuum),
+2003,South West,1,1. Total Last Births,100.0
+2003,South West,2,2. ANC 4+ Visits,94.69
+2003,South West,3,3. + Facility Delivery,71.68
+2003,South West,4,4. + Skilled Attendant,69.76
+2003,South West,5,5. + Newborn PNC (Full Continuum),
+2008,North Central,1,1. Total Last Births,100.0
+2008,North Central,2,2. ANC 4+ Visits,56.83
+2008,North Central,3,3. + Facility Delivery,35.28
+2008,North Central,4,4. + Skilled Attendant,33.07
+2008,North Central,5,5. + Newborn PNC (Full Continuum),19.27
+2008,North East,1,1. Total Last Births,100.0
+2008,North East,2,2. ANC 4+ Visits,39.71
+2008,North East,3,3. + Facility Delivery,14.8
+2008,North East,4,4. + Skilled Attendant,13.33
+2008,North East,5,5. + Newborn PNC (Full Continuum),8.08
+2008,North West,1,1. Total Last Births,100.0
+2008,North West,2,2. ANC 4+ Visits,30.82
+2008,North West,3,3. + Facility Delivery,9.17
+2008,North West,4,4. + Skilled Attendant,8.98
+2008,North West,5,5. + Newborn PNC (Full Continuum),6.31
+2008,South East,1,1. Total Last Births,100.0
+2008,South East,2,2. ANC 4+ Visits,86.45
+2008,South East,3,3. + Facility Delivery,67.33
+2008,South East,4,4. + Skilled Attendant,65.95
+2008,South East,5,5. + Newborn PNC (Full Continuum),30.63
+2008,South South,1,1. Total Last Births,100.0
+2008,South South,2,2. ANC 4+ Visits,67.98
+2008,South South,3,3. + Facility Delivery,39.35
+2008,South South,4,4. + Skilled Attendant,38.46
+2008,South South,5,5. + Newborn PNC (Full Continuum),22.38
+2008,South West,1,1. Total Last Births,100.0
+2008,South West,2,2. ANC 4+ Visits,89.71
+2008,South West,3,3. + Facility Delivery,68.54
+2008,South West,4,4. + Skilled Attendant,67.46
+2008,South West,5,5. + Newborn PNC (Full Continuum),51.49
+2013,North Central,1,1. Total Last Births,100.0
+2013,North Central,2,2. ANC 4+ Visits,52.25
+2013,North Central,3,3. + Facility Delivery,29.34
+2013,North Central,4,4. + Skilled Attendant,28.74
+2013,North Central,5,5. + Newborn PNC (Full Continuum),0.93
+2013,North East,1,1. Total Last Births,100.0
+2013,North East,2,2. ANC 4+ Visits,32.96
+2013,North East,3,3. + Facility Delivery,9.96
+2013,North East,4,4. + Skilled Attendant,9.89
+2013,North East,5,5. + Newborn PNC (Full Continuum),0.72
+2013,North West,1,1. Total Last Births,100.0
+2013,North West,2,2. ANC 4+ Visits,22.03
+2013,North West,3,3. + Facility Delivery,5.73
+2013,North West,4,4. + Skilled Attendant,5.69
+2013,North West,5,5. + Newborn PNC (Full Continuum),0.46
+2013,South East,1,1. Total Last Births,100.0
+2013,South East,2,2. ANC 4+ Visits,77.95
+2013,South East,3,3. + Facility Delivery,48.13
+2013,South East,4,4. + Skilled Attendant,47.66
+2013,South East,5,5. + Newborn PNC (Full Continuum),4.78
+2013,South South,1,1. Total Last Births,100.0
+2013,South South,2,2. ANC 4+ Visits,64.07
+2013,South South,3,3. + Facility Delivery,31.95
+2013,South South,4,4. + Skilled Attendant,31.49
+2013,South South,5,5. + Newborn PNC (Full Continuum),3.68
+2013,South West,1,1. Total Last Births,100.0
+2013,South West,2,2. ANC 4+ Visits,89.67
+2013,South West,3,3. + Facility Delivery,60.08
+2013,South West,4,4. + Skilled Attendant,59.51
+2013,South West,5,5. + Newborn PNC (Full Continuum),10.55
+2018,North Central,1,1. Total Last Births,100.0
+2018,North Central,2,2. ANC 4+ Visits,54.7
+2018,North Central,3,3. + Facility Delivery,37.5
+2018,North Central,4,4. + Skilled Attendant,35.97
+2018,North Central,5,5. + Newborn PNC (Full Continuum),10.32
+2018,North East,1,1. Total Last Births,100.0
+2018,North East,2,2. ANC 4+ Visits,43.94
+2018,North East,3,3. + Facility Delivery,18.42
+2018,North East,4,4. + Skilled Attendant,16.47
+2018,North East,5,5. + Newborn PNC (Full Continuum),4.35
+2018,North West,1,1. Total Last Births,100.0
+2018,North West,2,2. ANC 4+ Visits,42.52
+2018,North West,3,3. + Facility Delivery,11.77
+2018,North West,4,4. + Skilled Attendant,11.07
+2018,North West,5,5. + Newborn PNC (Full Continuum),2.53
+2018,South East,1,1. Total Last Births,100.0
+2018,South East,2,2. ANC 4+ Visits,84.33
+2018,South East,3,3. + Facility Delivery,69.17
+2018,South East,4,4. + Skilled Attendant,66.46
+2018,South East,5,5. + Newborn PNC (Full Continuum),37.5
+2018,South South,1,1. Total Last Births,100.0
+2018,South South,2,2. ANC 4+ Visits,72.71
+2018,South South,3,3. + Facility Delivery,43.58
+2018,South South,4,4. + Skilled Attendant,43.16
+2018,South South,5,5. + Newborn PNC (Full Continuum),12.36
+2018,South West,1,1. Total Last Births,100.0
+2018,South West,2,2. ANC 4+ Visits,89.99
+2018,South West,3,3. + Facility Delivery,66.25
+2018,South West,4,4. + Skilled Attendant,65.36
+2018,South West,5,5. + Newborn PNC (Full Continuum),27.21
+2024,North Central,1,1. Total Last Births,100.0
+2024,North Central,2,2. ANC 4+ Visits,40.49
+2024,North Central,3,3. + Facility Delivery,11.31
+2024,North Central,4,4. + Skilled Attendant,11.08
+2024,North Central,5,5. + Newborn PNC (Full Continuum),2.36
+2024,North East,1,1. Total Last Births,100.0
+2024,North East,2,2. ANC 4+ Visits,50.63
+2024,North East,3,3. + Facility Delivery,19.65
+2024,North East,4,4. + Skilled Attendant,18.68
+2024,North East,5,5. + Newborn PNC (Full Continuum),4.52
+2024,North West,1,1. Total Last Births,100.0
+2024,North West,2,2. ANC 4+ Visits,49.77
+2024,North West,3,3. + Facility Delivery,25.94
+2024,North West,4,4. + Skilled Attendant,25.49
+2024,North West,5,5. + Newborn PNC (Full Continuum),5.76
+2024,South East,1,1. Total Last Births,100.0
+2024,South East,2,2. ANC 4+ Visits,76.89
+2024,South East,3,3. + Facility Delivery,47.28
+2024,South East,4,4. + Skilled Attendant,45.42
+2024,South East,5,5. + Newborn PNC (Full Continuum),8.55
+2024,South South,1,1. Total Last Births,100.0
+2024,South South,2,2. ANC 4+ Visits,75.93
+2024,South South,3,3. + Facility Delivery,35.3
+2024,South South,4,4. + Skilled Attendant,34.69
+2024,South South,5,5. + Newborn PNC (Full Continuum),14.27
+2024,South West,1,1. Total Last Births,100.0
+2024,South West,2,2. ANC 4+ Visits,88.28
+2024,South West,3,3. + Facility Delivery,45.98
+2024,South West,4,4. + Skilled Attendant,45.16
+2024,South West,5,5. + Newborn PNC (Full Continuum),16.75

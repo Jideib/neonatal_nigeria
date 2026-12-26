@@ -1,0 +1,4 @@
+Feature_Tier,ROC_AUC_2024,PR_AUC_2024,Brier_2024
+Tier 1: Pre-Delivery Core (19 vars),0.6473,0.0877,0.0388
+Tier 2: + Birth Size & Weighed (21 vars),0.6639,0.0876,0.0387
+Tier 3: + Intrapartum & Barriers (25 vars),0.6783,0.0937,0.0386
