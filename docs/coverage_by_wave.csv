@@ -1,0 +1,67 @@
+group,variable,2003,2008,2013,2018,2024,label
+outcome and timing,b3,Y,Y,Y,Y,Y,date of birth (cmc)
+outcome and timing,b4,Y,Y,Y,Y,Y,sex of child
+outcome and timing,b5,Y,Y,Y,Y,Y,child is alive
+outcome and timing,b6,Y,Y,Y,Y,Y,age at death
+outcome and timing,b7,Y,Y,Y,Y,Y,age at death (months-imputed)
+outcome and timing,v008,Y,Y,Y,Y,Y,date of interview (cmc)
+outcome and timing,b0,Y,Y,Y,Y,Y,child is twin
+outcome and timing,bord,Y,Y,Y,Y,Y,birth order number
+outcome and timing,b11,Y,Y,Y,Y,Y,preceding birth interval
+outcome and timing,b12,Y,Y,Y,Y,Y,succeeding birth interval
+survey design,caseid,Y,Y,Y,Y,Y,case identification
+survey design,v001,Y,Y,Y,Y,Y,cluster number
+survey design,v002,Y,Y,Y,Y,Y,household number
+survey design,v003,Y,Y,Y,Y,Y,respondent's line number
+survey design,v005,Y,Y,Y,Y,Y,sample weight
+survey design,v021,Y,Y,Y,Y,Y,primary sampling unit
+survey design,v022,Y,Y,Y,Y,Y,sample stratum number
+survey design,v023,Y,Y,Y,Y,Y,sample domain
+geography,v024,Y,Y,Y,Y,Y,region
+geography,v025,Y,Y,Y,Y,Y,type of place of residence
+geography,v101,Y,Y,Y,Y,Y,region
+geography,v102,Y,Y,Y,Y,Y,type of place of residence
+mother and household,v012,Y,Y,Y,Y,Y,current age - respondent
+mother and household,v106,Y,Y,Y,Y,Y,highest educational level
+mother and household,v130,Y,Y,Y,Y,Y,religion
+mother and household,v190,Y,Y,Y,Y,Y,wealth index
+mother and household,v191,Y,Y,Y,Y,Y,wealth index factor score
+mother and household,v701,Y,Y,Y,Y,Y,partner's education level
+mother and household,v702,Y,Y,Y,Y,Y,highest year of education
+mother and household,v714,Y,Y,Y,Y,Y,respondent currently working
+mother and household,v717,Y,Y,Y,Y,Y,respondent's occupation
+water and sanitation,v113,Y,Y,Y,Y,Y,source of drinking water
+water and sanitation,v115,Y,Y,Y,Y,Y,time to get to water source
+water and sanitation,v116,Y,Y,Y,Y,Y,type of toilet facility
+antenatal and delivery,m14,Y,Y,Y,Y,Y,antenatal visits for pregnancy
+antenatal and delivery,m15,Y,Y,Y,Y,Y,place of delivery
+antenatal and delivery,m3a,Y,Y,Y,Y,Y,assistance: doctor
+antenatal and delivery,m3b,Y,Y,Y,Y,Y,assistance: nurse/midwife
+antenatal and delivery,m3c,Y,Y,Y,Y,Y,assistance: auxiliary midwife
+antenatal and delivery,m3d,Y,Y,Y,Y,Y,assistance: cs health profess.
+antenatal and delivery,m3e,Y,Y,Y,Y,Y,assistance: cs health profe-na
+antenatal and delivery,m3f,Y,Y,Y,Y,Y,assistance: trained birth a-na
+antenatal and delivery,m3g,Y,Y,Y,Y,Y,assistance: trad.birth attend.
+antenatal and delivery,m3h,Y,Y,Y,Y,Y,"assistance: relative, friend"
+antenatal and delivery,m3i,Y,Y,Y,Y,Y,assistance: cs other person-na
+antenatal and delivery,m3k,Y,Y,Y,Y,Y,assistance: other resp (uncod)
+antenatal and delivery,m17,Y,Y,Y,Y,Y,delivery by caesarian section
+antenatal and delivery,m19,Y,Y,Y,Y,Y,birth weight (kilos - 3 dec.)
+postnatal and feeding,m4,Y,Y,Y,Y,Y,duration of breastfeeding
+postnatal and feeding,m34,Y,Y,Y,Y,Y,when child put to breast
+postnatal and feeding,m70,-,Y,Y,Y,Y,Baby postnatal check within 2 months
+postnatal and feeding,m71,-,Y,Y,Y,Y,Time after delivery postnatal check took place
+empowerment,v739,Y,Y,Y,Y,Y,who decides how to spend money
+empowerment,v743a,Y,Y,Y,Y,Y,final say on own health care
+empowerment,v743b,Y,Y,Y,Y,Y,final say on making large household purchases
+empowerment,v743d,Y,Y,Y,Y,Y,final say on visits to family or relatives
+empowerment,v743f,-,Y,Y,Y,Y,Person who usually decides what to do with money husband earns
+empowerment,v744a,Y,Y,Y,Y,Y,wife beating justified if she goes out without telling him
+empowerment,v744b,Y,Y,Y,Y,Y,wife beating justified if she neglects the children
+empowerment,v744c,Y,Y,Y,Y,Y,wife beating justified if she argues with him
+empowerment,v744d,Y,Y,Y,Y,Y,wife beating justified if she refuses to have sex with him
+empowerment,v744e,Y,Y,Y,Y,Y,wife beating justified if she burns the food
+contraception and fertility,v201,Y,Y,Y,Y,Y,total children ever born
+contraception and fertility,v213,Y,Y,Y,Y,Y,currently pregnant
+contraception and fertility,v313,Y,Y,Y,Y,Y,current use by method type
+contraception and fertility,v501,Y,Y,Y,Y,Y,current marital status

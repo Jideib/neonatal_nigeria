@@ -1,0 +1,457 @@
+wave,variable,code,label
+2003,v024,1,north central
+2003,v024,2,north east
+2003,v024,3,north west
+2003,v024,4,south east
+2003,v024,5,south south
+2003,v024,6,south west
+2003,v025,1,urban
+2003,v025,2,rural
+2003,v106,0,no education
+2003,v106,1,primary
+2003,v106,2,secondary
+2003,v106,3,higher
+2003,v701,0,no education
+2003,v701,1,primary
+2003,v701,2,secondary
+2003,v701,3,higher
+2003,v701,8,don't know
+2003,v130,1,catholic
+2003,v130,2,protestant
+2003,v130,3,other christian
+2003,v130,4,islam
+2003,v130,5,traditionalist
+2003,v130,6,other
+2003,v190,1,poorest
+2003,v190,2,poorer
+2003,v190,3,middle
+2003,v190,4,richer
+2003,v190,5,richest
+2003,v113,10,piped water
+2003,v113,11,piped into dwelling
+2003,v113,12,piped into yard/plot
+2003,v113,13,public tap
+2003,v113,20,well water
+2003,v113,21,open well in dwelling
+2003,v113,22,open well in yard/plot
+2003,v113,23,open public well
+2003,v113,30,covered well/borehole
+2003,v113,31,protected well in dwelling
+2003,v113,32,protected well in yard/plot
+2003,v113,33,protected public well
+2003,v113,40,surface water
+2003,v113,41,spring
+2003,v113,42,"river, stream"
+2003,v113,43,"pond, lake"
+2003,v113,44,dam
+2003,v113,51,rainwater
+2003,v113,61,tanker truck
+2003,v113,62,water vendor
+2003,v113,71,bottled water
+2003,v113,96,other
+2003,v113,97,not dejure resident
+2003,v116,10,flush toilet
+2003,v116,11,flush toilet
+2003,v116,20,pit toilet latrine
+2003,v116,21,traditional pit latrine
+2003,v116,22,ventilated improved pit (vip) latrine
+2003,v116,30,no facility
+2003,v116,31,bush/field
+2003,v116,32,river
+2003,v116,96,other
+2003,v116,97,not dejure resident
+2003,v501,0,never married
+2003,v501,1,married
+2003,v501,2,living together
+2003,v501,3,widowed
+2003,v501,4,divorced
+2003,v501,5,not living together
+2003,v714,0,no
+2003,v714,1,yes
+2003,v743a,1,respondent alone
+2003,v743a,2,respondent and husband/partner
+2003,v743a,3,respondent and other person
+2003,v743a,4,husband/partner alone
+2003,v743a,5,someone else
+2003,v743a,6,decision not made/not applicable
+2003,v743b,1,respondent alone
+2003,v743b,2,respondent and husband/partner
+2003,v743b,3,respondent and other person
+2003,v743b,4,husband/partner alone
+2003,v743b,5,someone else
+2003,v743b,6,decision not made/not applicable
+2003,v743d,1,respondent alone
+2003,v743d,2,respondent and husband/partner
+2003,v743d,3,respondent and other person
+2003,v743d,4,husband/partner alone
+2003,v743d,5,someone else
+2003,v743d,6,decision not made/not applicable
+2003,b4,1,male
+2003,b4,2,female
+2008,v024,1,North Central
+2008,v024,2,North East
+2008,v024,3,North West
+2008,v024,4,South East
+2008,v024,5,South South
+2008,v024,6,South West
+2008,v025,1,Urban
+2008,v025,2,Rural
+2008,v106,0,No education
+2008,v106,1,Primary
+2008,v106,2,Secondary
+2008,v106,3,Higher
+2008,v701,0,No education
+2008,v701,1,Primary
+2008,v701,2,Secondary
+2008,v701,3,Higher
+2008,v701,8,Don't know
+2008,v130,1,Catholic
+2008,v130,2,Other Christian
+2008,v130,3,Islam
+2008,v130,4,Traditionalist
+2008,v130,96,Other
+2008,v190,1,Poorest
+2008,v190,2,Poorer
+2008,v190,3,Middle
+2008,v190,4,Richer
+2008,v190,5,Richest
+2008,v113,10,PIPED WATER
+2008,v113,11,Piped into dwelling
+2008,v113,12,Piped to yard/plot
+2008,v113,13,Public tap/standpipe
+2008,v113,20,TUBE WELL WATER
+2008,v113,21,Tube well or borehole
+2008,v113,30,DUG WELL (OPEN/PROTECTED)
+2008,v113,31,Protected well
+2008,v113,32,Unprotected well
+2008,v113,40,SURFACE WATER
+2008,v113,41,Protected spring
+2008,v113,42,Unprotected spring
+2008,v113,43,River/dam/lake/ponds/stream/canal/irrigation channel
+2008,v113,51,Rainwater
+2008,v113,61,Tanker truck
+2008,v113,62,Cart with small tank
+2008,v113,71,Bottled water
+2008,v113,72,Sachet water (in a bag)
+2008,v113,96,Other
+2008,v113,97,Not a dejure resident
+2008,v116,10,FLUSH TOILET
+2008,v116,11,Flush to piped sewer system
+2008,v116,12,Flush to septic tank
+2008,v116,13,Flush to pit latrine
+2008,v116,14,Flush to somewhere else
+2008,v116,15,"Flush, don't know where"
+2008,v116,20,PIT TOILET LATRINE
+2008,v116,21,Ventilated Improved Pit latrine (VIP)
+2008,v116,22,Pit latrine with slab
+2008,v116,23,Pit latrine without slab/open pit
+2008,v116,30,NO FACILITY
+2008,v116,31,No facility/bush/field
+2008,v116,41,Composting toilet
+2008,v116,42,Bucket toilet
+2008,v116,43,Hanging toilet/latrine
+2008,v116,96,Other
+2008,v116,97,Not a dejure resident
+2008,v501,0,Never in union
+2008,v501,1,Married
+2008,v501,2,Living with partner
+2008,v501,3,Widowed
+2008,v501,4,Divorced
+2008,v501,5,No longer living together/separated
+2008,v714,0,No
+2008,v714,1,Yes
+2008,v743a,1,Respondent alone
+2008,v743a,2,Respondent and husband/partner
+2008,v743a,3,Respondent and other person
+2008,v743a,4,Husband/partner alone
+2008,v743a,5,Someone else
+2008,v743a,6,Other
+2008,v743b,1,Respondent alone
+2008,v743b,2,Respondent and husband/partner
+2008,v743b,3,Respondent and other person
+2008,v743b,4,Husband/partner alone
+2008,v743b,5,Someone else
+2008,v743b,6,Other
+2008,v743d,1,Respondent alone
+2008,v743d,2,Respondent and husband/partner
+2008,v743d,3,Respondent and other person
+2008,v743d,4,Husband/partner alone
+2008,v743d,5,Someone else
+2008,v743d,6,Other
+2008,b4,1,Male
+2008,b4,2,Female
+2013,v024,1,north central
+2013,v024,2,north east
+2013,v024,3,north west
+2013,v024,4,south east
+2013,v024,5,south south
+2013,v024,6,south west
+2013,v025,1,urban
+2013,v025,2,rural
+2013,v106,0,no education
+2013,v106,1,primary
+2013,v106,2,secondary
+2013,v106,3,higher
+2013,v701,0,no education
+2013,v701,1,primary
+2013,v701,2,secondary
+2013,v701,3,higher
+2013,v701,8,don't know
+2013,v130,1,catholic
+2013,v130,2,other christian
+2013,v130,3,islam
+2013,v130,4,traditionalist
+2013,v130,96,other
+2013,v190,1,poorest
+2013,v190,2,poorer
+2013,v190,3,middle
+2013,v190,4,richer
+2013,v190,5,richest
+2013,v113,10,piped water
+2013,v113,11,piped into dwelling
+2013,v113,12,piped to yard/plot
+2013,v113,13,public tap/standpipe
+2013,v113,20,tube well water
+2013,v113,21,tube well or borehole
+2013,v113,30,dug well (open/protected)
+2013,v113,31,protected well
+2013,v113,32,unprotected well
+2013,v113,40,surface water
+2013,v113,41,protected spring
+2013,v113,42,unprotected spring
+2013,v113,43,river/dam/lake/ponds/stream/canal/irirgation channel
+2013,v113,51,rainwater
+2013,v113,61,tanker truck
+2013,v113,62,cart with small tank
+2013,v113,71,bottled water
+2013,v113,96,other
+2013,v113,97,not dejure resident
+2013,v116,11,flush - to piped sewer system
+2013,v116,12,flush - to septic tank
+2013,v116,13,flush - to pit latrine
+2013,v116,14,flush - to somewhere else
+2013,v116,15,flush - don't know where
+2013,v116,21,pit latrine - ventilated improved pit (vip)
+2013,v116,22,pit latrine - with slab
+2013,v116,23,pit latrine - without slab / open pit
+2013,v116,31,no facility
+2013,v116,41,composting toilet
+2013,v116,42,bucket toilet
+2013,v116,43,hanging toilet/latrine
+2013,v116,96,other
+2013,v116,97,not dejure resident
+2013,v501,0,never married
+2013,v501,1,married
+2013,v501,2,living together
+2013,v501,3,widowed
+2013,v501,4,divorced
+2013,v501,5,not living together
+2013,v714,0,no
+2013,v714,1,yes
+2013,v743a,1,respondent alone
+2013,v743a,2,respondent and husband/partner
+2013,v743a,3,respondent and other person
+2013,v743a,4,husband/partner alone
+2013,v743a,5,someone else
+2013,v743a,6,other
+2013,v743b,1,respondent alone
+2013,v743b,2,respondent and husband/partner
+2013,v743b,3,respondent and other person
+2013,v743b,4,husband/partner alone
+2013,v743b,5,someone else
+2013,v743b,6,other
+2013,v743d,1,respondent alone
+2013,v743d,2,respondent and husband/partner
+2013,v743d,3,respondent and other person
+2013,v743d,4,husband/partner alone
+2013,v743d,5,someone else
+2013,v743d,6,other
+2013,b4,1,male
+2013,b4,2,female
+2018,v024,1,north central
+2018,v024,2,north east
+2018,v024,3,north west
+2018,v024,4,south east
+2018,v024,5,south south
+2018,v024,6,south west
+2018,v025,1,urban
+2018,v025,2,rural
+2018,v106,0,no education
+2018,v106,1,primary
+2018,v106,2,secondary
+2018,v106,3,higher
+2018,v701,0,no education
+2018,v701,1,primary
+2018,v701,2,secondary
+2018,v701,3,higher
+2018,v701,8,don't know
+2018,v130,1,catholic
+2018,v130,2,other christian
+2018,v130,3,islam
+2018,v130,4,traditionalist
+2018,v130,96,other
+2018,v190,1,poorest
+2018,v190,2,poorer
+2018,v190,3,middle
+2018,v190,4,richer
+2018,v190,5,richest
+2018,v113,10,piped water
+2018,v113,11,piped into dwelling
+2018,v113,12,piped to yard/plot
+2018,v113,13,piped to neighbor
+2018,v113,14,public tap/standpipe
+2018,v113,20,tube well water
+2018,v113,21,tube well or borehole
+2018,v113,30,dug well (open/protected)
+2018,v113,31,protected well
+2018,v113,32,unprotected well
+2018,v113,40,surface from spring
+2018,v113,41,protected spring
+2018,v113,42,unprotected spring
+2018,v113,43,river/dam/lake/ponds/stream/canal/irrigation channel
+2018,v113,51,rainwater
+2018,v113,61,tanker truck
+2018,v113,62,cart with small tank
+2018,v113,71,bottled water
+2018,v113,92,sachet water
+2018,v113,96,other
+2018,v113,97,not a dejure resident
+2018,v116,10,flush toilet
+2018,v116,11,flush to piped sewer system
+2018,v116,12,flush to septic tank
+2018,v116,13,flush to pit latrine
+2018,v116,14,flush to somewhere else
+2018,v116,15,"flush, don't know where"
+2018,v116,20,pit toilet latrine
+2018,v116,21,ventilated improved pit latrine (vip)
+2018,v116,22,pit latrine with slab
+2018,v116,23,pit latrine without slab/open pit
+2018,v116,30,no facility
+2018,v116,31,no facility/bush/field
+2018,v116,41,composting toilet
+2018,v116,42,bucket toilet
+2018,v116,43,hanging toilet/latrine
+2018,v116,96,other
+2018,v116,97,not a dejure resident
+2018,v501,0,never in union
+2018,v501,1,married
+2018,v501,2,living with partner
+2018,v501,3,widowed
+2018,v501,4,divorced
+2018,v501,5,no longer living together/separated
+2018,v714,0,no
+2018,v714,1,yes
+2018,v743a,1,respondent alone
+2018,v743a,2,respondent and husband/partner
+2018,v743a,3,respondent and other person
+2018,v743a,4,husband/partner alone
+2018,v743a,5,someone else
+2018,v743a,6,other
+2018,v743b,1,respondent alone
+2018,v743b,2,respondent and husband/partner
+2018,v743b,3,respondent and other person
+2018,v743b,4,husband/partner alone
+2018,v743b,5,someone else
+2018,v743b,6,other
+2018,v743d,1,respondent alone
+2018,v743d,2,respondent and husband/partner
+2018,v743d,3,respondent and other person
+2018,v743d,4,husband/partner alone
+2018,v743d,5,someone else
+2018,v743d,6,other
+2018,b4,1,male
+2018,b4,2,female
+2024,v024,1,north west
+2024,v024,2,north east
+2024,v024,3,north central
+2024,v024,4,south east
+2024,v024,5,south south
+2024,v024,6,south west
+2024,v025,1,urban
+2024,v025,2,rural
+2024,v106,0,no education
+2024,v106,1,primary
+2024,v106,2,secondary
+2024,v106,3,higher
+2024,v106,8,don't know
+2024,v701,0,no education
+2024,v701,1,primary
+2024,v701,2,secondary
+2024,v701,3,higher
+2024,v701,8,don't know
+2024,v130,1,catholic
+2024,v130,2,other christian
+2024,v130,3,islam
+2024,v130,4,traditionalist
+2024,v130,96,other
+2024,v190,1,poorest
+2024,v190,2,poorer
+2024,v190,3,middle
+2024,v190,4,richer
+2024,v190,5,richest
+2024,v113,10,piped water
+2024,v113,11,piped into dwelling
+2024,v113,12,piped to yard/plot
+2024,v113,13,piped to neighbor
+2024,v113,14,public tap/standpipe
+2024,v113,20,tube well water
+2024,v113,21,tube well or borehole
+2024,v113,30,dug well (open/protected)
+2024,v113,31,protected well
+2024,v113,32,unprotected well
+2024,v113,40,surface from spring
+2024,v113,41,protected spring
+2024,v113,42,unprotected spring
+2024,v113,43,river/dam/lake/ponds/stream/canal/irrigation channel
+2024,v113,51,rainwater
+2024,v113,61,tanker truck
+2024,v113,62,cart with small tank
+2024,v113,71,bottled water
+2024,v113,72,sachet water
+2024,v113,96,other
+2024,v113,97,not a de jure resident
+2024,v116,10,flush toilet
+2024,v116,11,flush to piped sewer system
+2024,v116,12,flush to septic tank
+2024,v116,13,flush to pit latrine
+2024,v116,14,flush to somewhere else
+2024,v116,15,"flush, don't know where"
+2024,v116,20,pit toilet latrine
+2024,v116,21,ventilated improved pit latrine (vip)
+2024,v116,22,pit latrine with slab
+2024,v116,23,pit latrine without slab/open pit
+2024,v116,30,no facility
+2024,v116,31,no facility/bush/field
+2024,v116,41,composting toilet
+2024,v116,42,bucket toilet
+2024,v116,43,hanging toilet/latrine
+2024,v116,96,other
+2024,v116,97,not a de jure resident
+2024,v501,0,never in union
+2024,v501,1,married
+2024,v501,2,living with partner
+2024,v501,3,widowed
+2024,v501,4,divorced
+2024,v501,5,no longer living together/separated
+2024,v714,0,no
+2024,v714,1,yes
+2024,v743a,1,respondent alone
+2024,v743a,2,respondent and husband/partner
+2024,v743a,3,respondent and other person
+2024,v743a,4,husband/partner alone
+2024,v743a,5,someone else
+2024,v743a,6,other
+2024,v743b,1,respondent alone
+2024,v743b,2,respondent and husband/partner
+2024,v743b,3,respondent and other person
+2024,v743b,4,husband/partner alone
+2024,v743b,5,someone else
+2024,v743b,6,other
+2024,v743d,1,respondent alone
+2024,v743d,2,respondent and husband/partner
+2024,v743d,3,respondent and other person
+2024,v743d,4,husband/partner alone
+2024,v743d,5,someone else
+2024,v743d,6,other
+2024,b4,1,male
+2024,b4,2,female
