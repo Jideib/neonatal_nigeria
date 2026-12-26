@@ -1,0 +1,38 @@
+# DHS raw & individual-level processed data (strictly confidential)
+data/raw/
+data/processed/
+*.dta
+*.parquet
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Allow ONLY aggregated,non-idenitifiable summary tables for BI and manuscript
+!data/bi/
+!data/bi/.csv
+!data/docs/
+!data/docs/.csv
+
+# Large model binaries & nested Hugging Face Space repo (hosted on HF Hub)
+hugging_face_spaces/
+*.joblib
+*.pkl
+*.pt
+*.onnx
+hugging_face_spaces/
+
