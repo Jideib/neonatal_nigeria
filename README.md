@@ -7,7 +7,7 @@ An end-to-end epidemiological machine learning pipeline, health-equity analytics
 This repository supports two complementary outputs:
 1. **Prospective Clinical & Community Triage Modeling:** Leakage-controlled risk stratification models trained on 2003–2018 cohorts ($n = 99,007$) and prospectively validated on the 2024 NDHS cohort ($n = 27,356$) using survey-weighted evaluation metrics with a Clinical & CHW Risk-Stratification App named NeoRisk Nigeria hosted on Hugging Face Spaces; (https://huggingface.co/spaces/jideib/neorisk-nigeria) — Interactive pre-delivery neonatal mortality risk screening calculator powered by the calibrated Random Forest pipeline.
 
-2. **Service-Delivery & Operations Dashboard (Power BI + Streamlit):** Interactive monitoring of maternal–newborn care-continuum drop-offs, regional health equity gaps, structural access barriers, and What-If intervention scenarios. `app.py` (mirrors `powerbi/NeoRisk_Operations_Dashboard.pbix`) — Executive multi-region funnel analytics, structural access bottlenecks, and DAX-style What-If intervention simulations.
+2. **Service-Delivery & Operations Dashboard (Tableau):** Interactive monitoring of maternal–newborn care-continuum drop-offs, regional health equity gaps, structural access barriers, and What-If intervention scenarios. 
 
 ---
 
@@ -44,19 +44,6 @@ neorisk_nigeria/
 
 *(Note: Raw NDHS `.dta` microdata files and individual-level `.parquet` datasets are excluded via `.gitignore` in accordance with The DHS Program data-use terms.)*
 
----
-
-## Quickstart & Local Execution
-
-### 1. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Launch the Interactive Service-Delivery Dashboard
-```bash
-streamlit run app.py
-```
 
 ### 3. Re-run Manuscript Ablation & Equity Audits (Requires Authorized NDHS Files)
 Place the authorized Nigeria DHS Birth Recode (`NGBR*.DTA`) files in `data/raw/`, build the processed datasets, and run:
